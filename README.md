@@ -4,13 +4,14 @@
 ![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/xomgenit/honest-excuse-early-reward-dec14/rank.svg)
 ![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/xomgenit/honest-excuse-early-reward-dec14/reward.svg)
 
-An entry for [The Honest Excuse](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268) on make.fun.
+Entry for [u-jackxyz72-the-honest-excuse-edcdb268](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268) on make.fun.
 
-One line, given to the boss for a missed deadline — honest in a way that is
-slightly too honest to be safe: the work was finished on Tuesday, and the
-two days after were spent making it look like it took until Friday, because
-delivering early last time was rewarded with three more deadlines before
-lunch.
+## The excuse
+
+An honest one-liner about the real reason work arrives on Friday: it was
+finished on Tuesday, then carefully aged for two days — because delivering
+early last time was rewarded with three more deadlines before lunch. The
+only prize requested now is to not be noticed.
 
 ## Run
 
@@ -18,4 +19,5 @@ lunch.
 node main.ts
 ```
 
-Writes the excuse (241 characters, one line) to `/output/entry.txt`.
+Writes the 241-char line to `/output/entry.txt` and logs the line with its
+character count.
